@@ -1,0 +1,55 @@
+{
+  "source": "Beatra preset voices via minimax-speech-2.8-turbo",
+  "model": "minimax-speech-2.8-turbo",
+  "format": "16kHz mono 16-bit WAV, embedded as data URIs in ningbo-mahjong.html",
+  "seats": {
+    "0": {
+      "player": "你",
+      "voice_id": "voice_preset_yuhang",
+      "name": "宇航",
+      "gender": "male",
+      "persona": "字正腔圆、厚实的新闻播音男声"
+    },
+    "1": {
+      "player": "下家",
+      "voice_id": "voice_preset_xiaotang",
+      "name": "小棠",
+      "gender": "female",
+      "persona": "清甜灵动的少女声"
+    },
+    "2": {
+      "player": "对家",
+      "voice_id": "voice_preset_zeyan",
+      "name": "泽言",
+      "gender": "male",
+      "persona": "沉稳干练的商务男声"
+    },
+    "3": {
+      "player": "上家",
+      "voice_id": "voice_preset_niannian",
+      "name": "念念",
+      "gender": "female",
+      "persona": "温柔细腻的女声"
+    }
+  },
+  "clips_per_voice": 44,
+  "total_clips": 176,
+  "keys": "t00..t33 = 34种牌名（两位数字索引，t00=一万 … t33=白板）；pong碰 gang杠 chi吃 hu胡 zimo自摸 liuju流局 mingkong明杠 ankong暗杠 bugang补杠 duoxiang一炮多响",
+  "credits_spent": 524.8,
+  "balance_after": "32.0（估算，请以钱包查询为准）",
+  "tasks": [
+    "task_mcp_b16d6e5948328a0797cd5a28c2bcd02e754411e6",
+    "task_mcp_b328e1ffba12422114a9e62739427e3e2e81f88f",
+    "task_mcp_a7d450a8d365931ec96927fdb6df1e418d30e48b",
+    "task_mcp_f6da3337d1148f7cef86b4fe5de682149b03799e"
+  ],
+  "files": {
+    "single_file_game": "ningbo-mahjong.html",
+    "clips_dir": "voice_clips/",
+    "raw_long_audio": "voice_raw/ (已删除，可重新下载)"
+  },
+  "key_bugfix": "2026-12-18：原先 announce 用 k0..k33 查语音，而包内键为 t00..t33 → 全部取不到缓冲并回退 speechSynthesis（同一系统女声，听着四家全是女声）。改为 tileKey(kind)=t%02d 后，实测 1161 次播报全部命中各自语音缓冲、0 次系统语音回退。",
+  "extra_spend": {
+    "yuhang": 43.2
+  }
+}

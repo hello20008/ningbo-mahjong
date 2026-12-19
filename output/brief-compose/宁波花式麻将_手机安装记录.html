@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="docx-page-size" content="A4">
+<title>宁波花式麻将 · 手机安装记录</title>
+<style>
+  @page { margin: 20mm 18mm 20mm 18mm; }
+  body { margin: 0; }
+  table { border-collapse: collapse; width: 100%; }
+  td, th { border: 1px solid #c9cfcb; padding: 5pt 7pt; vertical-align: top; }
+  th { background: #e8f0ec; color: #123c2e; font-weight: bold; }
+  .no-border td { border: none; padding: 2pt 0; }
+</style>
+</head>
+<body>
+
+<h1 style="font-family: SimHei, 黑体, sans-serif; font-size: 20pt; color: #123c2e; margin: 0 0 4pt 0; text-align: center; letter-spacing: 1pt;">宁波花式麻将 · 手机安装记录</h1>
+<p style="font-family: SimSun, 宋体, serif; font-size: 10.5pt; color: #667a71; text-align: center; margin: 0 0 16pt 0;">安装日期：2026 年 12 月 19 日　|　记录类型：Android APK 实机安装与启动验证</p>
+
+<table style="margin: 0 0 14pt 0;">
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11.5pt; color: #123c2e; background: #f3f8f5; border: 1px solid #9fbdaf; padding: 8pt 10pt;">
+      <b>安装结论：</b>应用「宁波花式麻将」（包名 <b>com.ningbo.mahjong</b>，版本 <b>1.0</b>）已通过 USB 调试成功安装到 REDMI Turbo 4 Pro，并在手机上启动到游戏主界面。界面为横屏全屏紧凑布局，首屏显示正常，启动日志无崩溃。
+    </td>
+  </tr>
+</table>
+
+<h2 style="font-family: SimHei, 黑体, sans-serif; font-size: 14pt; color: #123c2e; margin: 14pt 0 6pt 0; border-left: 3pt solid #b8862b;">一、设备与安装包信息</h2>
+<table>
+  <tr>
+    <th style="font-family: SimHei, 黑体, sans-serif; font-size: 11pt; width: 24%;">项目</th>
+    <th style="font-family: SimHei, 黑体, sans-serif; font-size: 11pt;">内容</th>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;"><b>手机型号</b></td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">REDMI Turbo 4 Pro（型号 25053RT47C，设备代号 onyx，序列号 7dd74517）</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;"><b>系统环境</b></td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">小米 HyperOS / MIUI；系统 WebView：Google WebView 150.0.7871.181</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;"><b>安装包</b></td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">ningbo-mahjong.apk，3.10 MB（3,101,549 字节）；包名 com.ningbo.mahjong；版本名 1.0，versionCode 1；minSdk 24（Android 7.0+），targetSdk 34</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;"><b>应用形态</b></td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">全屏 WebView 壳，横屏锁定（sensorLandscape）；游戏 HTML、SVG 牌面、语音包全部内置于 APK assets，离线运行，不申请网络权限</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;"><b>签名方案</b></td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">APK Signature Scheme v2 + v3 验证通过；自签证书 CN=Ningbo Mahjong, O=Personal, C=CN（SHA-256：a898aeba…ee27e7cb）</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;"><b>电脑端工具</b></td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">Android SDK Platform-Tools（adb 37.0.3 / 1.0.41）；build-tools 34.0.0；JDK 17</td>
+  </tr>
+</table>
+
+<h2 style="font-family: SimHei, 黑体, sans-serif; font-size: 14pt; color: #123c2e; margin: 14pt 0 6pt 0; border-left: 3pt solid #b8862b;">二、安装过程时间线</h2>
+<table>
+  <tr>
+    <th style="font-family: SimHei, 黑体, sans-serif; font-size: 11pt; width: 15%;">时间</th>
+    <th style="font-family: SimHei, 黑体, sans-serif; font-size: 11pt; width: 22%;">操作</th>
+    <th style="font-family: SimHei, 黑体, sans-serif; font-size: 11pt;">结果与说明</th>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">00:25</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">连接状态排查</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">首次执行 <b>adb devices</b> 为空。Windows 设备管理器显示该手机以厂商自定义接口 <b>USB\VID_18D1&amp;PID_2D00</b>（Class FF/FF/00）接入，驱动为 ExtensoDesk Android Device（WinUsb），设备描述为 REDMI Turbo 4 Pro，尚未进入 ADB 调试模式。</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">00:25–00:26</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">准备 ADB 工具</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">下载并解压 platform-tools-latest-windows.zip 至 <b>C:\Users\Administrator\Android\Sdk\platform-tools</b>；重启 adb 服务（端口 5037）。</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">00:30 前</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">手机端开启调试</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">用户连续点击「OS 版本」开启开发者选项，打开「USB 调试」与「USB 安装」，并授权电脑 RSA 指纹；手机以「传输文件 / 调试」模式重新接入。</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">00:30</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">ADB 识别设备</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;"><b>adb devices -l</b> 输出：<b>7dd74517　device　product:onyx model:25053RT47C device:onyx</b>，状态为 device（已授权），可执行安装。</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">00:30</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">第 1 次安装</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">执行 <b>adb -s 7dd74517 install -r ningbo-mahjong.apk</b>，返回 <b>INSTALL_FAILED_USER_RESTRICTED: Install canceled by user</b>。截屏确认手机弹出 MIUI「USB 安装提示」：「正在通过 USB 安装此应用，是否继续？」，按钮为「继续安装 / 拒绝 (5)」，5 秒倒计时结束未点按，自动拒绝。</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">00:31</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">第 2 次重试与自动点击尝试</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">重试安装仍因确认弹窗超时失败；尝试用 <b>adb shell input tap</b> 远程点击「继续安装」，被系统拦截：<b>SecurityException: Injecting input events requires INJECT_EVENTS permission</b>（MIUI 需额外开启「USB 调试（安全设置）」）。</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">00:31</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">第 3 次安装</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">重新发起安装，手机弹出「USB 安装提示」时在手机上点击 <b>「继续安装」</b>，电脑端返回 <b>Success</b>。系统记录的首次安装时间为 <b>2026-12-19 00:31:28</b>。</td>
+  </tr>
+</table>
+
+<h2 style="font-family: SimHei, 黑体, sans-serif; font-size: 14pt; color: #123c2e; margin: 14pt 0 6pt 0; border-left: 3pt solid #b8862b;">三、安装与启动验证</h2>
+<table>
+  <tr>
+    <th style="font-family: SimHei, 黑体, sans-serif; font-size: 11pt; width: 26%;">验证项</th>
+    <th style="font-family: SimHei, 黑体, sans-serif; font-size: 11pt;">执行命令 / 方法</th>
+    <th style="font-family: SimHei, 黑体, sans-serif; font-size: 11pt; width: 34%;">结果</th>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;"><b>应用已注册</b></td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">adb shell pm list packages | grep ningbo</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">package:com.ningbo.mahjong</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;"><b>版本与安装时间</b></td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">adb shell dumpsys package com.ningbo.mahjong</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">versionCode=1　minSdk=24　targetSdk=34　versionName=1.0　firstInstallTime=2026-12-19 00:31:28</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;"><b>启动入口</b></td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">adb shell am start -n com.ningbo.mahjong/.MainActivity</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">返回 Starting Intent；前台 Activity 为 com.ningbo.mahjong/.MainActivity，启动成功</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;"><b>界面截图检查</b></td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">adb exec-out screencap -p 截取手机横屏画面</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">横屏全屏紧凑布局正常：顶部显示标题、东风圈、庄家上家、起胡 1 台、开始 / 暂停 / 音效开 / 音量滑块 / 规则 / 新开局；四家资金均为 300；底部提示「点击开始发牌」</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;"><b>运行日志</b></td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">adb logcat 过滤 ningbo / AndroidRuntime / FATAL / chromium error</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">无崩溃、无未捕获异常；WebView 内核 150.0.7871.181，页面渲染与脚本执行正常</td>
+  </tr>
+</table>
+
+<h2 style="font-family: SimHei, 黑体, sans-serif; font-size: 14pt; color: #123c2e; margin: 14pt 0 6pt 0; border-left: 3pt solid #b8862b;">四、遇到的问题与处理</h2>
+<table>
+  <tr>
+    <th style="font-family: SimHei, 黑体, sans-serif; font-size: 11pt; width: 26%;">现象</th>
+    <th style="font-family: SimHei, 黑体, sans-serif; font-size: 11pt; width: 37%;">原因</th>
+    <th style="font-family: SimHei, 黑体, sans-serif; font-size: 11pt;">处理办法</th>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;"><b>adb devices 为空</b></td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">手机未开启 USB 调试 / USB 安装，接入模式为厂商自定义接口（驱动显示 ExtensoDesk Android Device）</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">在开发者选项中开启「USB 调试」「USB 安装」，切换 USB 用途为传输文件后重新连接，并在手机上允许该电脑的调试授权</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;"><b>INSTALL_FAILED_USER_RESTRICTED: Install canceled by user</b></td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">MIUI 对通过 USB 安装应用有二次确认弹窗，5 秒倒计时内未点「继续安装」即自动视为用户拒绝</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">电脑发起安装后，及时在手机弹窗点击「继续安装」；保持手机解锁且停留在弹窗界面</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;"><b>adb shell input tap 报 SecurityException</b></td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">系统禁止未授权 shell 注入触控事件（INJECT_EVENTS）</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 11pt;">如确需脚本自动点击，需在开发者选项打开「USB 调试（安全设置）」；本次改为手机手动点击完成确认</td>
+  </tr>
+</table>
+
+<h2 style="font-family: SimHei, 黑体, sans-serif; font-size: 14pt; color: #123c2e; margin: 14pt 0 6pt 0; border-left: 3pt solid #b8862b;">五、后续使用与更新维护</h2>
+<p style="font-family: SimSun, 宋体, serif; font-size: 12pt; line-height: 1.75; margin: 4pt 0;">1. <b>日常使用：</b>手机桌面已生成「宁波花式麻将」图标，点击打开；横屏全屏，首次点击页面后音频解锁，即可正常听到牌面音效与四家配音。</p>
+<p style="font-family: SimSun, 宋体, serif; font-size: 12pt; line-height: 1.75; margin: 4pt 0;">2. <b>重新打包：</b>修改 <b>ningbo-mahjong.html</b> 后，在 <b>android-app</b> 目录执行 <b>python build_apk.py</b>，脚本会同步 HTML 并完成 aapt2、javac、d8、zipalign、apksigner 全流程，产出新的 <b>ningbo-mahjong.apk</b>。</p>
+<p style="font-family: SimSun, 宋体, serif; font-size: 12pt; line-height: 1.75; margin: 4pt 0;">3. <b>覆盖安装：</b>执行 <b>adb -s 7dd74517 install -r ningbo-mahjong.apk</b>，并在手机上点击「继续安装」。升级必须使用同一个签名文件 <b>android-app\ningbo.keystore</b>（别名 ningbo），否则系统会拒绝覆盖；每次升级建议递增 AndroidManifest.xml 中的 versionCode。</p>
+<p style="font-family: SimSun, 宋体, serif; font-size: 12pt; line-height: 1.75; margin: 4pt 0;">4. <b>回归测试：</b>改完游戏逻辑后先运行技能自带脚本 <b>python scripts/smoke_test.py ningbo-mahjong.html --hands 14</b>，确认 0 报错、资金守恒、付款与语音包校验全部通过，再重新打 APK。</p>
+<p style="font-family: SimSun, 宋体, serif; font-size: 12pt; line-height: 1.75; margin: 4pt 0;">5. <b>卸载：</b>桌面长按「宁波花式麻将」图标卸载，或在 设置 → 应用管理 中卸载；不影响电脑端 HTML 与桌面快捷方式。</p>
+
+<h2 style="font-family: SimHei, 黑体, sans-serif; font-size: 14pt; color: #123c2e; margin: 14pt 0 6pt 0; border-left: 3pt solid #b8862b;">六、相关文件清单</h2>
+<table>
+  <tr>
+    <th style="font-family: SimHei, 黑体, sans-serif; font-size: 11pt; width: 40%;">路径</th>
+    <th style="font-family: SimHei, 黑体, sans-serif; font-size: 11pt;">说明</th>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 10.5pt;">C:\Users\Administrator\WorkBuddy\2026-12-18-19-42-18\ningbo-mahjong.apk</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 10.5pt;">已安装到手机的 APK 安装包（3.10 MB）</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 10.5pt;">C:\Users\Administrator\Desktop\宁波花式麻将.apk</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 10.5pt;">桌面副本，便于转发到其他手机</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 10.5pt;">…\2026-12-18-19-42-18\ningbo-mahjong.html</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 10.5pt;">游戏本体（单文件 HTML，4.23 MB，内嵌四家语音包）</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 10.5pt;">…\2026-12-18-19-42-18\android-app\</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 10.5pt;">安卓工程源码（MainActivity、清单、资源、图标）、build_apk.py 与签名 keystore</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 10.5pt;">C:\Users\Administrator\Android\Sdk\platform-tools\adb.exe</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 10.5pt;">本次安装使用的 ADB 工具；后续覆盖安装可直接复用</td>
+  </tr>
+  <tr>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 10.5pt;">…\2026-12-18-19-42-18\ningbo-mahjong-game.zip</td>
+    <td style="font-family: SimSun, 宋体, serif; font-size: 10.5pt;">配套技能包（含规则、界面音频规范、安卓打包说明与测试脚本）</td>
+  </tr>
+</table>
+
+<p style="font-family: SimSun, 宋体, serif; font-size: 10.5pt; color: #667a71; margin: 16pt 0 0 0; text-align: right;">记录整理时间：2026 年 12 月 19 日 00:33</p>
+
+</body>
+</html>

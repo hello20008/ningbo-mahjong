@@ -1,0 +1,20 @@
+{
+  "source": "2026年12月18日 21点22分.m4a",
+  "source_duration_sec": 3.456,
+  "sample_file": "my-voice-sample.wav",
+  "format": "16kHz mono 16-bit PCM",
+  "duration_sec": 2.54,
+  "f0_median_hz": 150.9,
+  "f0_range_hz": [
+    129.0,
+    400.0
+  ],
+  "voiced_frames": 34,
+  "note": "参考音色样本（已去除首尾静音并归一化音量）；保留原句内容，未做音色克隆合成",
+  "clone_input": {
+    "file": "my-voice-sample-14s.wav",
+    "duration_sec": 14.2,
+    "note": "服务要求克隆样本至少 10 秒；把 2.54 秒原声等间隔重复 5 遍（间隔 0.3 秒）拼到 14.2 秒，已上传为 artifact_01MA4TA32Q224E6ZAQE5R84YA2",
+    "artifact_id": "artifact_01MA4TA32Q224E6ZAQE5R84YA2"
+  }
+}

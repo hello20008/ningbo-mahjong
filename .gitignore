@@ -1,0 +1,15 @@
+# 工作区内部（记忆、缓存）
+.workbuddy/
+__pycache__/
+*.pyc
+*.log
+
+# 个人录音 / 音色样本（不上传）
+my-voice-original.m4a
+my-voice-sample*.wav
+
+# Android 构建产物与签名密钥（保留在本地）
+android-app/build/
+android-app/assets/ningbo-mahjong.html
+android-app/ningbo.keystore
+*.idsig
